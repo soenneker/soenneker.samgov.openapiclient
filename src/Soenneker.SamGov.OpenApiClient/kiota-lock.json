@@ -2,7 +2,7 @@
   "descriptionHash": "17CFF1CB61A86B55C2D0E2D6111A7C8A002D358792ECFFB89C644F5660B60452660A9A927DB9C662DD26218EF4DAAB6F9C590215FE5ECB335D828C23122BC81D",
   "descriptionLocation": "../../openapi.fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.38.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "SamGovOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.SamGov.OpenApiClient",
